@@ -2,22 +2,7 @@
   "apiVersion": "dashboard.grafana.app/v2",
   "kind": "Dashboard",
   "metadata": {
-    "name": "adzvhzl",
-    "namespace": "default",
-    "uid": "6626fd70-59ca-47e0-9d9d-af34c9e75962",
-    "resourceVersion": "1780950918355009",
-    "generation": 1,
-    "creationTimestamp": "2026-06-08T20:35:18Z",
-    "labels": {
-      "grafana.app/deprecatedInternalID": "1579831460405248"
-    },
-    "annotations": {
-      "grafana.app/createdBy": "user:u000000001",
-      "grafana.app/folder": "ednq5u6zf12wwb",
-      "grafana.app/saved-from-ui": "Grafana v13.1.0-local (852996dd3e)",
-      "grafana.app/folderTitle": "gdev dashboards",
-      "grafana.app/folderUrl": "/dashboards/f/ednq5u6zf12wwb/gdev-dashboards"
-    }
+    "name": "adzvhzl"
   },
   "spec": {
     "annotations": [
@@ -36,7 +21,7 @@
           "enable": true,
           "hide": true,
           "iconColor": "rgba(0, 211, 255, 1)",
-          "name": "Annotations & Alerts",
+          "name": "Annotations \u0026 Alerts",
           "builtIn": true
         }
       }
